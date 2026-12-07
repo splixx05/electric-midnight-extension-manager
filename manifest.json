@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Extension Manager",
+  "version": "1.0",
+  "description": "Manage all extensions.",
+  "permissions": ["management"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Extension Manager"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
