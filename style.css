@@ -1,4 +1,5 @@
 @import url("./var.css");
+@import url("./fonts.css");
 
 * {
   box-sizing: border-box;
@@ -7,11 +8,9 @@
 }
 
 body {
-  width: 350px;
+  width: 400px;
   max-height: 500px;
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
-    sans-serif;
+  font-family: var(--font-text);
   overflow-y: auto;
   background: var(--bg);
   color: var(--fg);
@@ -27,8 +26,8 @@ body {
 
 .header h2 {
   font-size: 24px;
-  margin-bottom: 8px;
   color: var(--fg);
+  margin-bottom: 10px;
 }
 
 #search {
@@ -152,9 +151,41 @@ input:checked + .slider:before {
   font-size: 14px;
   padding: 4px;
   border-radius: 4px;
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
 }
 
 .btn-uninstall:hover {
   color: var(--danger);
-  background-color: var(--panel);
+}
+
+.btn-pin {
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.35;
+  filter: grayscale(100%);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+  padding: 2px 4px;
+  margin: 0 10px;
+}
+
+.btn-pin:hover {
+  opacity: 0.8;
+  color: var(--cyan);
+}
+
+.btn-pin.active {
+  opacity: 1;
+  filter: none;
+}
+
+.ext-card.pinned {
+  border-left: 3px solid var(--cyan);
 }

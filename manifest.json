@@ -3,7 +3,7 @@
   "name": "Extension Manager",
   "version": "1.0",
   "description": "Manage all extensions.",
-  "permissions": ["management"],
+  "permissions": ["management", "storage"],
   "action": {
     "default_popup": "popup.html",
     "default_title": "Extension Manager"

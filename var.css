@@ -23,6 +23,6 @@
   /* UI & Elements */
   --border-radius: 16px;
   --font-header: "Syncopate-bold", system-ui, sans-serif;
-  --font-text: "Roboto-Regular";
-  --font-mono: "JetBrainsMonoNerdFont", monospace;
+  --font-text: "Roboto-Regular", system-ui, sans-serif;
+  --font-mono: "JetBrainsMono NF", system-ui, sans-serif;
 }
